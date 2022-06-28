@@ -7,7 +7,7 @@ This page describes creation of a new release for NetColoc
 
 **NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
 
-### NOTE: Releases should be done from **master** branch. 
+### NOTE: Releases should be done from **main** branch. 
 
 # Testing
 
